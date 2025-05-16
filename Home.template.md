@@ -6,7 +6,6 @@
 - [Overview](#overview)
 - [Folder Structure](#folder-structure)
 - [Dependencies](#dependencies)
-- [Installation](#installation)
 - [Usage](#usage)
   - [Launch Files](#launch-files)
   - [Teleoperation](#teleoperation)
