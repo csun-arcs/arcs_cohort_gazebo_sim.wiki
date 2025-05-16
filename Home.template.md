@@ -8,7 +8,6 @@
 - [Dependencies](#dependencies)
 - [Installation](#installation)
 - [Usage](#usage)
-  - [Launching the Simulation](#launching-the-simulation)
   - [Launch Files](#launch-files)
   - [Teleoperation](#teleoperation)
   - [Navigation](#navigation)
