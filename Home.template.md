@@ -56,7 +56,9 @@ To use this package, ensure the following dependencies are installed:
   - `twist_stamper`
   - `joy`
 
-## Launch Files
+## Usage
+
+### Launch Files
 
 Below is a list of available launch files in this package:
 
@@ -66,7 +68,7 @@ Below is a list of available launch files in this package:
 _No launch files found._
 {% endfor %}
 
-## Teleoperation
+### Teleoperation
 
 The package supports two teleoperation modes:
 
@@ -85,7 +87,7 @@ The package supports two teleoperation modes:
 
 ---
 
-## Navigation
+### Navigation
 
 Navigation support is enabled with `use_navigation:=true`, which launches the `twist_mux` node:
 
