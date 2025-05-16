@@ -9,7 +9,7 @@
 - [Installation](#installation)
 - [Usage](#usage)
   - [Launching the Simulation](#launching-the-simulation)
-  - [Launch Arguments](#launch-arguments)
+  - [Launch Files](#launch-files)
   - [Teleoperation](#teleoperation)
   - [Navigation](#navigation)
 - [Configuration Files](#configuration-files)
