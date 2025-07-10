@@ -41,6 +41,18 @@ Arguments (pass arguments as '<name>:=<value>'):
         Use simulation time
         (default: 'true')
 
+    'use_clock_bridge':
+        Use Gazebo-to-ROS clock bridge
+        (default: 'true')
+
+    'use_gazebo':
+        Launch Gazebo
+        (default: 'true')
+
+    'use_spawner':
+        Use spawn entity node to spawn robot model.
+        (default: 'true')
+
     'use_lidar':
         If true, include the lidar in the robot description
         (default: 'false')
@@ -91,6 +103,10 @@ Arguments (pass arguments as '<name>:=<value>'):
 
     'debugger':
         Run in Debugger
+        (default: 'false')
+
+    'debug_env':
+        Debug environment variables
         (default: 'false')
 
     'on_exit_shutdown':
