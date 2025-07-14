@@ -53,6 +53,10 @@ Arguments (pass arguments as '<name>:=<value>'):
         Use spawn entity node to spawn robot model.
         (default: 'true')
 
+    'use_camera':
+        If true, include the camera in the robot description
+        (default: 'true')
+
     'use_lidar':
         If true, include the lidar in the robot description
         (default: 'false')
